@@ -28,7 +28,7 @@ async function apiFetch() {
 // display json data in on the web page
 function displayResponse(data) {
     const description = data.weather[0].description;
-    currentTemp.textContent = `${data.main.temp} °C`;
+    currentTemp.textContent = `${Math.round(data.main.temp)} °C`;
     weatherIcon.src = `https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`;
     weatherIcon.alt = description;
     captionDesc.textContent = description;
