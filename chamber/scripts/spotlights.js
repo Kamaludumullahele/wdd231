@@ -10,5 +10,4 @@ async function getMembers() {
         console.error(error);
     }
 }
-
 getMembers();
