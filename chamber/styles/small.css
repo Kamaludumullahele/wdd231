@@ -374,6 +374,7 @@ button {
     display: grid;
     max-width: 100%;
     border: #3d405c;
+    height: auto;
 }
 
 #forecast .forecast-description {
@@ -390,7 +391,7 @@ button {
 .spotlight h2 {
     color: #3d405c;
     margin-bottom: 1.5rem;
-    display:block;
+    display: block;
     background-color: orange;
     padding: 10px;
     border-radius: 8px;
@@ -420,10 +421,18 @@ button {
 }
 
 .spotlight-logo {
-    max-width: 150px;
-    height: auto;
+    width: 150px;
+    max-width: 100%;
+    height: 100px;
+    object-fit: contain;
     margin-bottom: 1rem;
     display: inline-block;
+}
+
+.spotlight-logo[src$="chinook-school-of-music.png"] {
+    background-color: #3d405c;
+    padding: 0.5rem;
+    border-radius: 4px;
 }
 
 .spotlight-card h3 {

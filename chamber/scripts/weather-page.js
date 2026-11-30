@@ -83,6 +83,8 @@ async function getForecast() {
             entry.appendChild(temperature);
 
             const icon = document.createElement("img");
+            icon.width = 100;
+            icon.height = 100;
             icon.src = `https://openweathermap.org/img/wn/${item.weather[0].icon}@2x.png`;
             icon.alt = item.weather[0].description;
 

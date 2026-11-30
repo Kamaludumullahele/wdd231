@@ -8,8 +8,6 @@
     <meta name="description"
         content="Browse the Chamber of Commerce business directory to find local businesses, services, and organisations serving our community.">
     <meta name="author" content="Kamal Udumulla Hele">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap">
     <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
@@ -23,7 +21,7 @@
 
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
-    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/larger.css" media="(min-width: 38rem)">
 
     <script src="scripts/directory.js" defer></script>
     <script src="scripts/weather-page.js" defer></script>
@@ -53,8 +51,8 @@
     </header>
     <main>
         <section class="hero">
-            <img src="images/hero.webp" alt="picture of Nose Hill adjecent to North Haven community area"
-                loading="lazy">
+            <img src="images/hero.webp" srcset="images/hero-824.webp 824w, images/hero.webp 900w" sizes="100vw"
+                alt="picture of Nose Hill adjecent to North Haven community area" fetchpriority="high">
             <div class="hero-content">
                 <h1>Welcome to North Haven Chamber of Commerce</h1>
                 <p>Connecting local businesses and community</p>
@@ -67,7 +65,7 @@
                 <h3>Calgary, Alberta</h3>
                 <p>Current temperature: <br><span id="current-temp"></span></p>
                 <figure id="weather-figure">
-                    <img id="weather-icon" alt="" hidden>
+                    <img id="weather-icon" alt="" width="100" height="100" hidden>
                     <figcaption id="weather-caption"></figcaption>
                 </figure>
             </section>

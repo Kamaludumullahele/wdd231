@@ -47,21 +47,23 @@ const displayBusinesses = (businesses) => {
     cards.appendChild(fragment);
 };
 
-gridButton.addEventListener("click", () => {
-    cards.classList.add("grid");
-    cards.classList.remove("list");
-    gridButton.setAttribute("aria-pressed", "true");
-    listButton.setAttribute("aria-pressed", "false");
-});
+if (cards && gridButton && listButton) {
+    gridButton.addEventListener("click", () => {
+        cards.classList.add("grid");
+        cards.classList.remove("list");
+        gridButton.setAttribute("aria-pressed", "true");
+        listButton.setAttribute("aria-pressed", "false");
+    });
 
-listButton.addEventListener("click", () => {
-    cards.classList.add("list");
-    cards.classList.remove("grid");
-    gridButton.setAttribute("aria-pressed", "false");
-    listButton.setAttribute("aria-pressed", "true");
-});
+    listButton.addEventListener("click", () => {
+        cards.classList.add("list");
+        cards.classList.remove("grid");
+        gridButton.setAttribute("aria-pressed", "false");
+        listButton.setAttribute("aria-pressed", "true");
+    });
 
-getBusinessesData();
+    getBusinessesData();
+}
 
 const navButton = document.querySelector('#menu-button');
 const navBar = document.querySelector('#nav-bar');
