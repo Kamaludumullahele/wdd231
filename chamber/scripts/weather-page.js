@@ -1,6 +1,9 @@
 // select html elements in the document
 const currentTemp = document.querySelector('#current-temp');
-const weatherIcon = document.querySelector('#weather-icon');
+const weatherIcon = document.createElement('img');
+weatherIcon.id = 'weather-icon';
+weatherIcon.width = 100;
+weatherIcon.height = 100;
 const captionDesc = document.querySelector('#weather-caption');
 
 // create required variables for the url
@@ -32,7 +35,7 @@ function displayResponse(data) {
     weatherIcon.src = `https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`;
     weatherIcon.alt = description;
     captionDesc.textContent = description;
-    weatherIcon.hidden = false;
+    captionDesc.before(weatherIcon);
 }
 apiFetch();
 
