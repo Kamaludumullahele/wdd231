@@ -379,3 +379,81 @@ button {
 #forecast .forecast-description {
     font-size: 1rem;
 }
+
+/****** Spotlight Section *****/
+.spotlight {
+    padding: 1rem;
+    text-align: center;
+    color: #3d405c;
+}
+
+.spotlight h2 {
+    color: #3d405c;
+    margin-bottom: 1.5rem;
+}
+
+#spotlight-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.spotlight-card {
+    background-color: white;
+    border: 2px solid #3d405c;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.spotlight-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.spotlight-logo {
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.spotlight-card h3 {
+    color: #3d405c;
+    margin: 0.5rem 0;
+    font-size: 1.3rem;
+}
+
+.spotlight-card p {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.spotlight-card a {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.spotlight-card a:hover {
+    text-decoration: underline;
+}
+
+.website-link {
+    display: inline-block;
+    background-color: #3d405c;
+    color: white !important;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+}
+
+.website-link:hover {
+    background-color: orange;
+    color: #3d405c !important;
+}
