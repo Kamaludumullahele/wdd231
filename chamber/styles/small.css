@@ -390,6 +390,10 @@ button {
 .spotlight h2 {
     color: #3d405c;
     margin-bottom: 1.5rem;
+    display:block;
+    background-color: orange;
+    padding: 10px;
+    border-radius: 8px;
 }
 
 #spotlight-cards {
