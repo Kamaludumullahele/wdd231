@@ -457,16 +457,16 @@ button {
     text-decoration: underline;
 }
 
-.website-link {
+.spotlight-card .website-link {
     display: inline-block;
     background-color: #3d405c;
-    color: white !important;
+    color: white;
     padding: 0.5rem 1rem;
     border-radius: 4px;
     margin-top: 0.5rem;
 }
 
-.website-link:hover {
+.spotlight-card .website-link:hover {
     background-color: orange;
-    color: #3d405c !important;
+    color: #3d405c;
 }
