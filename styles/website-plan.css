@@ -1,112 +1,58 @@
+img {
+    height: 24px;
+    width: 24px;
+    display: inline;
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
 span {
-    font-size: x-large;
-    font-weight: 700;
-}
-
-.nav-conatainer {
-    display: contents;
-}
-
-header {
-    display: grid;
-    grid-template-columns: 24px auto 1fr 44px;
-    align-items: center;
-    padding: 5px 0 5px 10px;
-    border-bottom: solid 1px #ddd;
-    column-gap: 8px;
-}
-
-header img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-header span {
-    font-size: 1.2rem;
-    color: #3d405c;
-}
-
-.hamburger {
-    border: none;
-    background: none;
-    color: #3d405c;
-    cursor: pointer;
-}
-
-.hamburger::before {
-    content: "\2630";
-    font-size: 2.5rem;
-}
-
-.hamburger.show::before {
-    content: "\00D7";
+    display: inline;
+    font-size: 1.5rem;
+    font-weight: 500;
 }
 
 #nav-bar {
-    display: none;
+    display: grid;
 }
 
-#nav-bar.show {
-    display: block;
+@media (min-width: 768px) {
+    header {
+        display: flex;
+        align-items: center;
+    }
+}
+
+.nav-container {
+    display: inline;
+}
+
+#nav-bar {
+    display: flex;
+    flex-direction: row;
 }
 
 #nav-bar ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
+    display: inline;
+    grid-template-columns: repeat(1fr 4);
+    align-content: center;
+    align-items: center;
+    padding: auto;
 }
 
 #nav-bar a {
     display: block;
-    padding: .8rem 10px;
-    color: #3d405c;
+    font-size: larger;
+    color: black;
+    font-weight: 500;
     text-decoration: none;
-    border-bottom: solid 1px #ddd;
 }
 
-#nav-bar ul.current {
-    background-color: #eee;
+#nav-button {
+    display: none;
 }
 
-#nav-bar a:hover {
+#nav-bar a.hover {
     background-color: #f4f1de;
-}
-
-@media (min-width: 768px) {
-    .hamburger {
-        display: none;
-    }
-
-    #nav-bar {
-        display: flex !important;
-        flex-direction: row;
-        gap: 0.5rem;
-        align-items: center;
-    }
-
-    #nav-bar ul {
-        display: inline;
-    }
-
-    #nav-bar a {
-        display: inline-block;
-        border-bottom: none;
-        padding: 0.5rem 1rem;
-        font-size: 0.95rem;
-    }
-
-    #nav-bar a:hover {
-        background-color: #f4f1de;
-        border-radius: 4px;
-    }
-
-    #nav-bar ul.current {
-        background-color: transparent;
-        border-bottom: 2px solid #3d405c;
-    }
-
-    #nav-bar ul.current a {
-        font-weight: bold;
-    }
+    border-radius: 5px;
 }
