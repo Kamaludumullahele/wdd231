@@ -7,8 +7,8 @@
 
 header {
     display: grid;
-    grid-template-columns: 24px auto 44px;
-    align-items: end;
+    grid-template-columns: 24px auto 1fr 44px;
+    align-items: center;
     padding: 5px 0 5px 10px;
     border-bottom: solid 1px #ddd;
     column-gap: 8px;
@@ -42,6 +42,10 @@ header span {
 }
 
 /************Navigation*******************/
+.nav-conatainer {
+    display: contents;
+}
+
 .navigation {
     display: none;
 }
