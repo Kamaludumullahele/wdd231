@@ -247,7 +247,7 @@ button {
 #business-cards.list a {
     grid-column: 4;
     margin: 0;
-    color: #0066cc;
+    color: #3d405c;
     text-decoration: none;
     font-size: 0.95rem;
 }
@@ -448,7 +448,7 @@ button {
 }
 
 .spotlight-card a {
-    color: #0066cc;
+    color: #3d405c;
     text-decoration: none;
     font-weight: 500;
 }
@@ -498,14 +498,14 @@ button {
 }
 
 .event-card h3 {
-    color: #1f4e79;
+    color: #3d405c;
 }
 
 .events-btn {
     display: inline-block;
     margin-top: 1.5rem;
     padding: .8rem 1.5rem;
-    background-color: #1f4e79;
+    background-color: #3d405c;
     color: white;
     text-decoration: none;
     border-radius: 5px;
