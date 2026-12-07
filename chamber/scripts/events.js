@@ -13,6 +13,10 @@ async function getEvents(params) {
     }
 }
 function displayEvents(data) {
+    if (!data || !data.events) {
+        console.error("No events data found!");
+        return;
+    }
     data.events.slice(0, 3).forEach(event => {
         const card = document.createElement("div");
         card.classList.add("event-card");
