@@ -28,6 +28,7 @@
     <script src="scripts/directory.js" defer></script>
     <script src="scripts/weather-page.js" defer></script>
     <script src="scripts/spotlight.js" defer></script>
+    <script src="scripts/events.js" defer></script>
 </head>
 
 <body>
@@ -73,8 +74,21 @@
             <section class="forecast">
                 <h2>Calgary Weather Forecast</h2>
                 <div id="forecast">Loading forecast...</div>
+                <p class="weather-source">
+                    Weather data provided by
+                    <a href="https://openweathermap.org/" target="_blank" rel="noopener noreferrer">
+                        OpenWeather
+                    </a>
+                </p>
             </section>
         </div>
+        <section class="current-events">
+            <h2>Upcoming Events</h2>
+            <div id="event-cards">
+                <!--JS will enter event cards here-->
+            </div>
+            <a href="events.html" class="events-button">View All Events</a>
+        </section>
         <section class="spotlight">
             <h2>Member Spotlight</h2>
 

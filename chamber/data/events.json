@@ -1,0 +1,21 @@
+{"events":
+[
+    {
+        "name": "Business Networking Night",
+        "date": "December 12, 2026",
+        "location": "Community Centre",
+        "description": "Meet local business owners and build new connections."
+    },
+    {
+        "name": "Small Business Workshop",
+        "date": "December 18, 2026",
+        "location": "Chamber Conference Room",
+        "description": "Learn practical strategies for growing your small business."
+    },
+    {
+        "name": "Holiday Business Social",
+        "date": "December 22, 2026",
+        "location": "Downtown Event Centre",
+        "description": "Celebrate the season with members of our business community."
+    }
+]}

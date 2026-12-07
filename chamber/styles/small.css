@@ -470,3 +470,49 @@ button {
     background-color: orange;
     color: #3d405c;
 }
+
+/*---CSS for Current Events cards--*/
+.current-events {
+    padding: 2rem;
+    text-align: center;
+}
+
+.current-events h2 {
+    color: #3d405c;
+    background-color: orange;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#event-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.event-card {
+    padding: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: lightyellow;
+}
+
+.event-card h3 {
+    color: #1f4e79;
+}
+
+.events-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: .8rem 1.5rem;
+    background-color: #1f4e79;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+@media (min-width: 768px) {
+    #event-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
