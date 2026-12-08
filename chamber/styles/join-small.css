@@ -8,7 +8,7 @@ html {
 }
 
 h1,
-h2,
+h2, h3, h4,
 button,
 fieldset legend {
     color: #3d405c;
@@ -119,4 +119,32 @@ form button {
 form button:hover {
     background-color: orange;
     cursor: grab;
+}
+
+.join-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.membership-cards {
+    display: grid;
+    gap: 1rem;
+}
+.membership-card {
+    padding: 1.5rem;
+    text-align: center;
+    background-color: #999;
+    border-radius: 5px;
+}
+h1 {
+    margin-left: 10px;
+}
+/******** Larger screen css*****************/
+
+@media screen and (min-width: 768px) {
+    .join-container {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
 }
