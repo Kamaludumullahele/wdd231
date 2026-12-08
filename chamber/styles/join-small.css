@@ -8,7 +8,9 @@ html {
 }
 
 h1,
-h2, h3, h4,
+h2,
+h3,
+h4,
 button,
 fieldset legend {
     color: #3d405c;
@@ -118,7 +120,7 @@ form button {
 
 form button:hover {
     background-color: orange;
-    cursor: grab;
+    cursor: pointer;
 }
 
 .join-container {
@@ -130,8 +132,33 @@ form button:hover {
 .membership-cards {
     display: grid;
     gap: 1rem;
-
 }
+
+dialog {
+    width: min(90%, 400px);
+    background-color: white;
+    border: 1px solid #3d405c;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+dialog button {
+    background-color: lightgray;
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    padding: 0.5rem 1rem;
+    border: 1px solid #3D405B;
+}
+
+dialog button:hover {
+    background-color: orange;
+}
+
+dialog::backdrop {
+    background-color: rgb(0 0 0 / 50%);
+}
+
 .membership-card {
     padding: 1.5rem;
     text-align: center;
@@ -139,8 +166,13 @@ form button:hover {
     border-radius: 8px;
     margin-right: 2rem;
     margin-bottom: 1rem;
-    
 }
+
+.membership-card button:hover {
+    cursor: pointer;
+    background-color: orange;
+}
+
 h1 {
     margin-left: 10px;
 }
@@ -148,8 +180,8 @@ h1 {
 .join-form h2,
 .membership-cards h2 {
     margin: 0 0 1rem;
-    
 }
+
 /******** Larger screen css*****************/
 
 @media screen and (min-width: 768px) {
@@ -160,5 +192,39 @@ h1 {
 
     .join-form {
         margin: 0 2%;
+    }
+}
+
+/****** Adding animations to the membership-cards***/
+.membership-card {
+    opacity: 0;
+    animation: fadeInUp .8s ease-out .2s 3 forwards;
+}
+
+.membership-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.membership-card:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.membership-card:nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+.membership-card:nth-child(4) {
+    animation-delay: 0.7s;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
