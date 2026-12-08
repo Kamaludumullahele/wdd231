@@ -130,15 +130,25 @@ form button:hover {
 .membership-cards {
     display: grid;
     gap: 1rem;
+
 }
 .membership-card {
     padding: 1.5rem;
     text-align: center;
-    background-color: #999;
-    border-radius: 5px;
+    background-color: wheat;
+    border-radius: 8px;
+    margin-right: 2rem;
+    margin-bottom: 1rem;
+    
 }
 h1 {
     margin-left: 10px;
+}
+
+.join-form h2,
+.membership-cards h2 {
+    margin: 0 0 1rem;
+    
 }
 /******** Larger screen css*****************/
 
@@ -146,5 +156,9 @@ h1 {
     .join-container {
         grid-template-columns: 1fr 1fr;
         align-items: start;
+    }
+
+    .join-form {
+        margin: 0 2%;
     }
 }
