@@ -1,11 +1,16 @@
-* {box-sizing: border-box;}
+* {
+    box-sizing: border-box;
+}
 
 html {
     -webkit-text-size-adjust: 100%;
     -ms-text-size-adjust: 100%;
 }
 
-h1 {
+h1,
+h2,
+button,
+fieldset legend {
     color: #3d405c;
 }
 
@@ -57,20 +62,20 @@ form {
         border-left-color: green;
     }
 
-    }
-    input[type=submit] {
-        border: none;
-        text-align: center;
-        background-color: #3d405c;
-        color: white;
-        border-radius: 1rem;
-        padding: .75rem 1.5rem;
-        margin: 2rem 0;
-        font-size: 1.2rem;
-        -webkit-appearance: none;
-        appearance: none;
-    }
+}
 
+input[type=submit] {
+    border: none;
+    text-align: center;
+    background-color: #3d405c;
+    color: white;
+    border-radius: 1rem;
+    padding: .75rem 1.5rem;
+    margin: 2rem 0;
+    font-size: 1.2rem;
+    -webkit-appearance: none;
+    appearance: none;
+}
 
 input:-webkit-autofill {
     -webkit-text-fill-color: #3D405B;
@@ -81,4 +86,37 @@ input:-webkit-autofill {
     padding: 0 1rem;
     border: 1px solid #E07A5F;
     border-radius: 6px;
+}
+
+fieldset {
+    border: 0;
+    padding: 0;
+    margin: 1rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+fieldset legend {
+    font-weight: 500;
+}
+
+fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.4rem 0;
+}
+
+input[type="radio"] {
+    margin: 0;
+}
+
+form button {
+    background-color: lightgrey;
+}
+
+form button:hover {
+    background-color: orange;
+    cursor: grab;
 }
