@@ -52,37 +52,115 @@
     </header>
     <main>
         <h1>Join</h1>
-        <form action="thankyou.html" method="get" class="join-form">
-            <h2>Membership Application Form</h2>
-            <input type="hidden" name="timestamp" id="timestamp">
+        <div class="join-container">
+            <form action="thankyou.html" method="get" class="join-form">
+                <h2>Membership Application Form</h2>
+                <input type="hidden" name="timestamp" id="timestamp">
 
-            <label>First Name <input type="text" name="first" required autocomplete="given-name"
-                    title="Your First Name"></label>
-            <label>Last Name <input type="text" name="last" required autocomplete="family-name"
-                    title="Your Last Name"></label>
-            <label>Organization Title <input type="text" name="title"
-                    title="Enter at least 7 characters using letters, spaces, or hyphens only."
-                    autocomplete="organization-title" pattern="[A-Za-z \-]{7,}"></label>
-            <label>Email Address<input type="email" name="email" required placeholder="john89@gmail.com"
-                    title="Your Email" autocomplete="email"></label>
-            <label>Mobile Phone Number<input type="tel" name="phone" autocomplete="tel"
-                    title="A Phone Number with dashes" placeholder="987-555-1234"></label>
-            <label>Business/Organization<input type="text" required name="Organizatonal Name"
-                    title="Your Organization/business name" autocomplete="organization"></label>
-            <label for="description">Description</label>
-            <textarea name="description" id="description"
-                title="Brief description of your business/organization"></textarea>
-            <fieldset>
-                <legend>Select Membership Level</legend>
-                <label><input type="radio" name="membership" value="np" required>Non-profit Membership</label>
-                <label><input type="radio" name="membership" value="bronze">Bronze Membership</label>
-                <label><input type="radio" name="membership" value="silver">Silver Membership</label>
-                <label><input type="radio" name="membership" value="gold">Gold Membership</label>
-            </fieldset>
-            <button type="submit">Apply For Membership</button>
+                <label>First Name <input type="text" name="first" required autocomplete="given-name"
+                        title="Your First Name"></label>
+                <label>Last Name <input type="text" name="last" required autocomplete="family-name"
+                        title="Your Last Name"></label>
+                <label>Organization Title <input type="text" name="title"
+                        title="Enter at least 7 characters using letters, spaces, or hyphens only."
+                        autocomplete="organization-title" pattern="[A-Za-z \-]{7,}"></label>
+                <label>Email Address<input type="email" name="email" required placeholder="john89@gmail.com"
+                        title="Your Email" autocomplete="email"></label>
+                <label>Mobile Phone Number<input type="tel" name="phone" autocomplete="tel"
+                        title="A Phone Number with dashes" placeholder="987-555-1234"></label>
+                <label>Business/Organization<input type="text" required name="Organizatonal Name"
+                        title="Your Organization/business name" autocomplete="organization"></label>
+                <label for="description">Description</label>
+                <textarea name="description" id="description"
+                    title="Brief description of your business/organization"></textarea>
+                <fieldset>
+                    <legend>Select Membership Level</legend>
+                    <label><input type="radio" name="membership" value="np" required>Non-profit Membership</label>
+                    <label><input type="radio" name="membership" value="bronze">Bronze Membership</label>
+                    <label><input type="radio" name="membership" value="silver">Silver Membership</label>
+                    <label><input type="radio" name="membership" value="gold">Gold Membership</label>
+                </fieldset>
+                <button type="submit">Apply For Membership</button>
 
-        </form>
+            </form>
+            <!---Membership cards-->
+            <section class="membership-cards">
+                <h2>Membership Levels</h2>
+                <div class="membership-card">
+                    <h3>NP Membership</h3>
+                    <p>For non-profite organizations</p>
+                    <button type="button" id="open-np">Learn More..</button>
+                </div>
+                <div class="membership-card">
+                    <h3>Bronze Membership</h3>
+                    <p>Basic Chamber Membership</p>
+                    <button type="button" id="open-bronze">Learn More..</button>
+                </div>
+                <div class="membership-card">
+                    <h3>Silver Membership</h3>
+                    <p>Additional Business Benifits</p>
+                    <button type="button" id="open-silver">Learn More..</button>
+                </div>
+                <div class="membership-card">
+                    <h3>Gold Membership</h3>
+                    <p>Our Premium Membership Level</p>
+                    <button type="button" id="open-gold">Learn More..</button>
+                </div>
+            </section>
+        </div>
+        <!--------Making 4 dialog boxes-->
+        <dialog id="np-modal">
+            <h3>NP Membership</h3>
+            <ul>
+                <li>For non-profit organizations</li>
+                <li>Access to Chamber Networking events</li>
+                <li>Listing oppertunity in the Chamber Directory</li>
+                <li>Access to training, worshops and seminars</li>
+                <li>Opportunity to promote non-profit events</li>
+            </ul>
+            <h4>Cost = Free</h4>
+            <button class="close-modal">Close</button>
+        </dialog>
 
+        <dialog id="bronze-modal">
+            <h3>Bronze Membership</h3>
+            <ul>
+                <li>Basic membership benefits</li>
+                <li>Business listing in the Chamber Directory</li>
+                <li>Access to networking events</li>
+                <li>Member discounts on selected events</li>
+                <li>Basic advertizing opportunities</li>
+            </ul>
+            <h4>Cost = $30 annual</h4>
+            <button class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="silver-modal">
+            <h3>Silver Membership</h3>
+            <ul>
+                <li>All Bronze membership benefits</li>
+                <li>Enhanced business directory listing</li>
+                <li>Priority registration for chamber events</li>
+                <li>Additional advertizing opportunities</li>
+                <li>Business Spotlight opportunities</li>
+            </ul>
+            <h4>Cost = $50 annual</h4>
+            <button class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="gold=modal">
+            <h3>Gold Membership</h3>
+            <ul>
+                <li>All Silver membership benefits</li>
+                <li>Homepage business spotlight opportunities</li>
+                <li>Premium business directory listing</li>
+                <li>Exclusive networing events</li>
+                <li>Greater discounts on chamber events</li>
+                <li>Social medial promotion opportunities</li>
+            </ul>
+            <h4>Cost = $75 annual</h4>
+            <button class="close-modal">Close</button>
+        </dialog>
     </main>
     <footer>
         <div class="footer-contact">
