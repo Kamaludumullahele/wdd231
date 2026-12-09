@@ -121,7 +121,7 @@ form button:hover {
 .membership-cards {
     display: grid;
     gap: 1rem;
-    margin: 1rem;
+    margin: 1rem 1rem 1rem 2%;
 }
 
 dialog {
@@ -183,6 +183,11 @@ h1 {
 
     .join-form {
         margin: 0 2%;
+    }
+
+    .membership-cards {
+        margin-top: 0;
+        margin-left: 1rem;
     }
 }
 
