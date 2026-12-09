@@ -227,3 +227,22 @@ h1 {
         transform: translateY(0);
     }
 }
+/******* Adding css for thankyou.html page****/
+.thankyou {
+    color: #3D405B;
+    max-width: 700px;
+    margin: 1rem auto;
+    align-items: center;
+}
+.thankyou h1 {
+    text-align: center;
+}
+#application-info {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background-color: antiquewhite;
+    border-radius: 10px;
+}
+#application-info p {
+    margin: 0.8rem 0;
+}

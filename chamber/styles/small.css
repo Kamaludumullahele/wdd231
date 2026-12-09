@@ -294,13 +294,13 @@ button {
 .hero-content h1 {
     font-size: 2.5rem;
     margin: 0;
-    color: wheat;
+    color: white;
 }
 
 .hero-content p {
     font-size: 1.25rem;
     margin: 10px 0 0 0;
-    color: wheat;
+    color: white;
 }
 
 .cta {
@@ -494,7 +494,7 @@ button {
     padding: 1.5rem;
     border: 1px solid #ccc;
     border-radius: 8px;
-    background-color: lightyellow;
+    background-color: wheat;
 }
 
 .event-card h3 {
