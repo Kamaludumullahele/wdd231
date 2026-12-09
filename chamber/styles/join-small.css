@@ -149,6 +149,7 @@ dialog button {
     right: 24px;
     padding: 0.5rem 1rem;
     border: 1px solid #3D405B;
+    border-radius: 5px;
 }
 
 dialog button:hover {
