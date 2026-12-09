@@ -121,6 +121,7 @@ form button:hover {
 .membership-cards {
     display: grid;
     gap: 1rem;
+    margin: 1rem;
 }
 
 dialog {
