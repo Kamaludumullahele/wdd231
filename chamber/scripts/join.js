@@ -26,3 +26,6 @@ document.querySelectorAll(".close-modal").forEach(button => {
     });
 });
 
+// adding hidden feild when the page loads
+const timestamp = document.querySelector("#timestamp");
+timestamp.value = new Date().toLocaleString();
