@@ -12,19 +12,25 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
         rel="stylesheet">
+    <!--  Stylesheets here -->
+    <link rel="stylesheet" href="final-base.css">
+    <link rel="stylesheet" href="final-large.css">
+    <link rel="stylesheet" href="final-normalize.css">
+    <!--   Scripts here -->
+    <script src="finalproject.js" defer></script>
 </head>
 
 <body>
     <header>
-        <img class="logo" src="logo.svg" alt="logo representing the site">
+        <img class="logo" src="logo.svg" alt="logo representing the site" width="96px" height="96px" loading="lazy">
         <span>Calgary Health and Wellness Finder</span>
         <div class="nav-conatainer">
             <nav id="nav-bar" class="navigation">
                 <ul>
                     <li><a class="current" href="index.html" aria-current="page">Home</a></li>
-                    <li><a href="#">Services</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Contact</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
             <button id="nav-button" class="hamburger" aria-label="Toggle navigation" aria-expanded="false"></button>
@@ -34,7 +40,19 @@
 
     </main>
     <footer>
+        <div class="social">
+            <a href="https://facebook.com" target="_blank"><img src="../images/facebook.svg" alt="facebook profile"
+                    width="24" height="24"></a>
+            <a href="https://github.com" target="_blank"><img src="../images/github.svg" alt="github profile" width="24"
+                    height="24"></a>
+            <a href="https://www.instagram.com" target="_blank"><img src="../images/instagram.svg" alt="instagram profile"
+                    width="24" height="24"></a>
+            <a href="https://www.linkedin.com" target="_blank"><img src="../images/linkedin.svg" alt="linkedin profile"
+                    width="24" height="24"></a>
 
+        </div>
+        <p>copyright &copy; <span id="currentyear"></span> Kamal Udumulla Hele | Canada</p>
+        <p id="lastModified"></p>
     </footer>
 </body>
 

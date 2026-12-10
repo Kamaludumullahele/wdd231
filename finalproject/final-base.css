@@ -1,0 +1,41 @@
+:root {
+    --primary-color: #1f5d7a;
+    --secondry-color: #4f8a65;
+    --background-color: #f4f7f5;
+    --card-color: #ffffff;
+    --text-color: #222222;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+/**** Footer ***********/
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    padding: 1rem;
+}
+
+footer img {
+    width: 44px;
+    height: 44px;
+    margin: 20px;
+    background-color: #ffffff;
+    border-radius: 4px;
+ 
+}
