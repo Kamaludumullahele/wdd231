@@ -35,8 +35,8 @@ header p {
 }
 
 img {
-    height: 320px;
-    width: 200px;
+    height: 24px;
+    width: 24px;
     display: inline;
     margin-left: 10px;
     margin-right: 5px;
@@ -50,6 +50,18 @@ span {
 
 #nav-bar {
     display: grid;
+}
+
+#wireframe.mobile {
+    height: 320px;
+    width: 200px;
+}
+
+.wireframe img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
 }
 
 @media (min-width: 768px) {
@@ -195,4 +207,28 @@ footer {
     text-align: center;
     padding: 1.5rem;
     margin-top: 2rem;
+}
+
+#wireframe img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1rem 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+#wireframe .mobile {
+    margin-top: 1rem;
+}
+
+#wireframe h3.mobile + img {
+    height: 320px;
+    width: auto;
+    object-fit: cover;
+}
+
+#wireframe h3.desktop + img {
+    max-width: 100%;
+    height: auto;
 }
