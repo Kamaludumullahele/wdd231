@@ -93,7 +93,7 @@ span {
 #nav-bar {
     display: flex;
     flex-direction: row;
-    justify-content:space-between;
+    justify-content: space-between;
     gap: 1rem;
 }
 
@@ -116,7 +116,7 @@ span {
     color: white;
     font-weight: 700;
     text-decoration: none;
-  
+
 }
 
 #nav-button {
@@ -149,33 +149,40 @@ li {
     display: grid;
     gap: 1rem;
 }
+
 .primary-color {
     background-color: var(--primary-color);
     color: white;
     padding-left: 1rem;
 }
+
 .primary-color h3 {
     color: white;
 }
+
 .secondary-color {
     background-color: var(--secondry-color);
-    color: white;
+    color: #000000;
     padding-left: 1rem;
 }
+
 .secondary-color h3 {
-    color: white;
+    color: #000000;
 }
+
 .light-color {
     background-color: var(--background-color);
     color: var(--text-color);
     border: 1px solid var(--primary-color);
     padding-left: 1rem;
 }
+
 .font-example {
     padding: 1rem;
     border: 2px solid var(--secondry-color);
     border-radius: 8px;
 }
+
 .sample-heading {
     color: var(--primary-color);
     font-size: 1.5rem;
