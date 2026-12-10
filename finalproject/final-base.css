@@ -14,9 +14,9 @@ header {
     background-color: var(--primary-color);
     color: white;
     text-align: center;
-    padding: 1rem 1rem;
+    padding: 3rem 1rem;
     display: grid;
-    grid-template-columns: 24px minmax(0, 1fr) auto auto;;
+    grid-template-columns: 24px minmax(0, 1fr) auto auto auto;;
     align-items: center;
 }
 

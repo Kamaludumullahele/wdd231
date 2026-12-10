@@ -1,0 +1,36 @@
+header {
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid black;
+}
+
+header span {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.nav-conatainer {
+    flex: 0 0 auto;
+}
+
+#nav-bar,
+#nav-bar ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+#nav-bar ul {
+    margin: 0;
+    padding: 0;
+}
+
+#nav-bar li,
+#nav-bar a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
