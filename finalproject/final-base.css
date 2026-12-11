@@ -14,20 +14,27 @@ header {
     background-color: var(--primary-color);
     color: white;
     text-align: center;
-    padding: 3rem 1rem;
+    padding: 1rem;
     display: grid;
-    grid-template-columns: 24px minmax(0, 1fr) auto auto auto;;
+    grid-template-columns: 24px minmax(0, 1fr) auto auto auto;
+    ;
     align-items: center;
 }
 
 header span {
-    margin-bottom: 0.5rem;
-    font-size: x-large;
+    margin-bottom: 0.25rem;
+    font-size: 1rem;
 
 }
+
 header .logo {
     width: 44px;
     height: 44px;
+}
+
+#nav-bar ul {
+    display: block;
+    flex-direction: column;
 }
 
 /**** Footer ***********/
@@ -46,26 +53,26 @@ footer img {
     margin: 20px;
     background-color: #ffffff;
     border-radius: 4px;
- 
+
 }
 
 /*** Navigation ***/
 #nav-bar {
-    display: flex;
-    flex-direction: row;
+    display: none;
+    flex-direction: column;
 }
 
 #nav-bar ul {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     list-style: none;
     margin: 0;
     padding: 0;
-    gap: 1rem;
+    gap: 0;
 }
 
 #nav-bar li {
-    display: inline;
+    display: block;
 }
 
 #nav-bar a {

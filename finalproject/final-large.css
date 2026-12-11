@@ -8,12 +8,18 @@ header {
 }
 
 header span {
-    margin: 0;
-    font-size: 2rem;
+    margin: 0.5rem;
+    font-size: 1.8rem;
+
 }
 
 .nav-conatainer {
     flex: 0 0 auto;
+}
+
+#nav-bar a {
+    font-size: 1.1rem;
+    padding: 1rem;
 }
 
 #nav-bar,
@@ -22,6 +28,7 @@ header span {
     flex-direction: row;
     flex-wrap: nowrap;
     align-items: center;
+    font-size: medium;
 }
 
 #nav-bar ul {
@@ -33,4 +40,8 @@ header span {
 #nav-bar a {
     flex: 0 0 auto;
     white-space: nowrap;
+}
+
+.hamburger {
+    display: none;
 }
