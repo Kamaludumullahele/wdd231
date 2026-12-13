@@ -516,3 +516,9 @@ button {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+/* Ensure hamburger button is clickable */
+header .hamburger {
+    position: relative;
+    z-index: 100;
+    cursor: pointer;
+}

@@ -1,0 +1,29 @@
+/* Large screens: 1025px and above - 3 column layout */
+@media (min-width: 1025px) {
+    #allPlaces {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #allPlaces div {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto auto;
+        grid-template-areas:
+            "photograph"
+            "name"
+            "description"
+            "location"
+            "button";
+    }
+
+    #allPlaces div h2 {
+        text-align: center;
+    }
+
+    #allPlaces div p {
+        text-align: center;
+    }
+
+    #allPlaces div address {
+        text-align: center;
+    }
+}

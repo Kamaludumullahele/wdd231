@@ -9,11 +9,16 @@
     padding: .5rem 10px;
 }
 
+#allPlaces {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
 #allPlaces div {
     margin: 1rem 8px;
     border: 1px solid #3D405B;
     border-radius: 8px;
-    align-items: center;
     display: grid;
     color: #3D405B;
     text-align: center;
@@ -22,8 +27,8 @@
     grid-template-columns: 1fr;
     grid-template-rows: auto auto auto auto auto;
     grid-template-areas:
-        "name"
         "photograph"
+        "name"
         "description"
         "location"
         "button";
@@ -55,7 +60,7 @@
     color: #3D405B;
     width: 10rem;
     justify-self: center;
-
+    grid-area: button;
 }
 
 #allPlaces button:hover {
