@@ -1,11 +1,5 @@
 /* Medium screens: 641px to 1024px - Single column, photo left, content right */
 @media only screen and (min-width: 641px) {
-    #allPlaces {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 1rem;
-    }
-
     #allPlaces div {
         grid-template-columns: 300px 1fr;
         grid-template-rows: auto auto auto auto;
@@ -16,36 +10,31 @@
             "photograph button";
         row-gap: 0;
     }
-       
+
     #allPlaces div img {
         width: 300px;
         height: auto;
-        grid-area: photograph;
     }
-    
+
     #allPlaces div h2 {
         margin: 0;
         padding: 0.5rem 10px 0 10px;
-        grid-area: name;
         line-height: 1;
     }
-    
+
     #allPlaces div p {
         margin: 0;
         padding: 0 10px;
-        grid-area: description;
         line-height: 1.2;
     }
-    
+
     #allPlaces div address {
         margin: 0;
         padding: 0.3rem 10px;
-        grid-area: location;
     }
-    
+
     #allPlaces button {
-        margin: 0.5rem 10px 0 10px;
-        grid-area: button;
-        margin-bottom: 10px;
+        margin: 0.5rem 10px 10px 10px;
+
     }
-}   
+}

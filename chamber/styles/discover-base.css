@@ -2,11 +2,17 @@
     box-sizing: border-box;
 }
 
+/* Color scheme - standardized */
+:root {
+    --primary-color: #3D405B;
+    --bg-color: #F5EFE0;
+    --accent-color: #FF9500;
+}
+
 .places-section h2 {
     text-align: center;
-    color: #3D405B;
-    padding: auto;
-    padding: .5rem 10px;
+    color: var(--primary-color);
+    padding: 0.5rem 10px;
 }
 
 #allPlaces {
@@ -17,12 +23,11 @@
 
 #allPlaces div {
     margin: 1rem 8px;
-    border: 1px solid #3D405B;
+    border: 1px solid var(--primary-color);
     border-radius: 8px;
     display: grid;
-    color: #3D405B;
-    text-align: center;
-    background-color: antiquewhite;
+    color: var(--primary-color);
+    background-color: var(--bg-color);
     overflow: hidden;
     grid-template-columns: 1fr;
     grid-template-rows: auto auto auto auto auto;
@@ -47,7 +52,6 @@
 #allPlaces div p {
     margin: 1rem 10px;
     grid-area: description;
-    font-size: medium;
 }
 
 #allPlaces div address {
@@ -57,14 +61,14 @@
 
 #allPlaces button {
     margin: 1rem;
-    color: #3D405B;
+    color: var(--primary-color);
     width: 10rem;
     justify-self: center;
     grid-area: button;
 }
 
 #allPlaces button:hover {
-    background-color: orange;
+    background-color: var(--accent-color);
     cursor: pointer;
 }
 
