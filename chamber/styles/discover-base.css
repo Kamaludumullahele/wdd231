@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+}
+
+.places-section h2 {
+    text-align: center;
+    color: #3D405B;
+    padding: auto;
+    padding: .5rem 10px;
+}
+
+#allPlaces div {
+    margin: 1rem 8px;
+    border: 1px solid #3D405B;
+    border-radius: 8px;
+    align-items: center;
+    display: grid;
+    color: #3D405B;
+    text-align: center;
+    background-color: antiquewhite;
+    overflow: hidden;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas:
+        "name"
+        "photograph"
+        "description"
+        "location"
+        "button";
+}
+
+#allPlaces div h2 {
+    margin: 1rem 10px;
+    grid-area: name;
+}
+
+#allPlaces div img {
+    width: 100%;
+    grid-area: photograph;
+}
+
+#allPlaces div p {
+    margin: 1rem 10px;
+    grid-area: description;
+    font-size: medium;
+}
+
+#allPlaces div address {
+    margin: 1rem 10px;
+    grid-area: location;
+}
+
+#allPlaces button {
+    margin: 1rem;
+    color: #3D405B;
+    width: 10rem;
+    justify-self: center;
+
+}
+
+#allPlaces button:hover {
+    background-color: orange;
+    cursor: pointer;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    color: white;
+    padding: 0.5rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+}

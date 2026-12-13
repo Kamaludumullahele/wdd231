@@ -24,11 +24,9 @@
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/larger.css" media="(min-width: 38rem)">
-
-    <script src="scripts/directory.js" defer></script>
-    <script src="scripts/weather-page.js" defer></script>
-    <script src="scripts/spotlight.js" defer></script>
-    <script src="scripts/events.js" defer></script>
+    <link rel="stylesheet" href="styles/discover-base.css">
+    <!--  scripts -->
+    <script type="module" src="scripts/discover.js" defer></script>
 </head>
 <header>
     <img class="chamber-logo" src="images/chamber-logo.svg" alt="chamber sign to represent chamber of commerce"
@@ -52,6 +50,12 @@
 </header>
 <main>
 
+    <body>
+        <section class="places-section">
+            <h2>Place to Visit</h2>
+            <div id="allPlaces"></div>
+        </section>
+    </body>
 </main>
 <footer>
     <div class="footer-contact">
