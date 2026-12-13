@@ -10,7 +10,7 @@ function displayItems(places) {
         // build the card element
         const thecard = document.createElement("div");
         // build the photo element
-        const thePhoto = document.createElement("img");
+        const thePhoto = document.createElement("figure");
         thePhoto.src = `images/${x.photo - link}`;
         thePhote.alt = x.name
         thecard.appendChild(thePhoto);
@@ -19,11 +19,20 @@ function displayItems(places) {
         theTitle.innerText = x.name;
         thecard.appendChild(theTitle);
         //build the address element
+        const theAddress = document.createElement("address");
+        theAddress.innerText = x.address;
+        thecard.appendChild(theAddress);
+        //build the description element
+        const theDescription = document.createElement("description");
+        theDescription.innerText = x.description;
+        thecard.appendChild(theDescription);
+
+        showHere().appendChild(thecard);
 
 
+    }); //end loop
+}; // end function
 
-
-
-    })
-}
+// start displaying all the in the JSON file
+displayItems(places);
 
