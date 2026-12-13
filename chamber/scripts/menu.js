@@ -3,13 +3,11 @@ const navBar = document.querySelector('#nav-bar');
 
 if (navButton && navBar) {
     navButton.addEventListener('click', () => {
-        navButton.classList.toggle('show');
+        const isOpen = navButton.classList.toggle('show');
+        navButton.setAttribute('aria-expanded', isOpen);
         navBar.classList.toggle('show');
     });
 }
 
-const year = document.getElementById("currentyear");
-if (year) year.textContent = new Date().getFullYear();
-
-const lastMod = document.getElementById("lastModified");
-if (lastMod) lastMod.textContent = `Last Modified: ${document.lastModified}`;
+document.getElementById("currentyear").textContent = new Date().getFullYear();
+document.getElementById("lastModified").textContent = `Last Modified: ${document.lastModified}`;
